@@ -1,0 +1,1 @@
+I don't know how much space Github allows for free projects, so let's keep this for stills and VOs and such, and keep most actual video offline
